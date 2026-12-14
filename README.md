@@ -1,36 +1,94 @@
-# Cristian Camilo Torres Ruiz
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img alt="Cristian Camilo Torres Ruiz — QA Automation · Full-Stack · LLM Workflows" src="./assets/banner-dark.svg" width="100%" />
+  </picture>
 
-**QA Automation · Full-Stack Development · LLM Workflows**  
-Bogotá, Colombia
+  <br />
+  <br />
 
-[Español](#español) · [English](#english) · [Portafolio / Portfolio](https://cristian-torres-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/cristiancamilotorres/)
+  <a href="https://cristian-torres-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-cristian--torres--portfolio.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/cristiancamilotorres/">
+    <img src="https://img.shields.io/badge/LinkedIn-cristiancamilotorres-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:cristiant2608@gmail.com">
+    <img src="https://img.shields.io/badge/Email-cristiant2608%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://cristian-torres-portfolio.vercel.app/cv-cristian-torres-en.pdf">
+    <img src="https://img.shields.io/badge/Resume-CV%20(EN%20%2F%20ES)-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
+  </a>
 
-## Español
+  <p>
+    <a href="#-español">🇪🇸 Español</a> · <a href="#-english">🇬🇧 English</a> · <a href="#-tech-stack">🛠 Tech Stack</a> · <a href="#-featured-work">🚀 Featured Work</a>
+  </p>
+</div>
 
-Soy ingeniero electrónico. Desarrollo aplicaciones web y APIs, automatizo pruebas de extremo a extremo y de API con Playwright y pytest, y construyo flujos con modelos de lenguaje (LLM). Desde 2022 trabajo en software para operaciones de transporte, capacitación y reportería.
+---
 
-**Herramientas principales** · Python, TypeScript, React, Node.js, FastAPI, Playwright, pytest y n8n.
+## 🇪🇸 Español
 
-### Proyectos destacados
+Soy **Ingeniero Electrónico** enfocado en **QA Automation, desarrollo full-stack y automatización con LLM**. Desde 2022 construyo y valido software para operaciones de transporte, capacitación corporativa y reportería operativa.
 
-- **MirrOS.** Mantengo una aplicación de código abierto para duplicar y grabar la pantalla del iPhone en Linux y Windows. He trabajado en la grabación, la localización bilingüe y el empaquetado de versiones. [Código](https://github.com/Cristiant2608/MirrOS) · [Descargas](https://github.com/Cristiant2608/MirrOS/releases) · [Pruebas en CI](https://github.com/Cristiant2608/MirrOS/blob/main/.github/workflows/tests.yml)
-- **Nuevo Renetur · Capacitación y operaciones.** Implementé la exportación a Excel del progreso de cursos y participé en la validación de rankings y asignaciones. En TNR Web y Driver contribuí a flujos de autorizaciones, vouchers digitales y paneles operativos.
-- **Automatización con n8n, Gemini y Todoist.** Creé un flujo de revisión diaria de tareas con prompts versionados, un esquema JSON para la respuesta de Gemini y entrega opcional del resumen por Telegram. [Probar demo](https://cristian-torres-portfolio.vercel.app/#llm-demo)
-- **Amaré Flores.** Sitio con un catálogo de ramos y un flujo para preparar pedidos por WhatsApp. [Ver el sitio](https://amare-flores.vercel.app/)
+```ts
+const cristian = {
+  location: "Bogotá, Colombia (UTC-5)",
+  focus: ["QA Automation (E2E & API)", "Full-Stack Web", "LLM Workflows"],
+  openSource: "MirrOS — iPhone screen mirroring & recording for Linux/Windows",
+  productionWeb: ["nuevorenetur.com.co", "amare-flores.vercel.app"],
+  openTo: "Roles remotos/híbridos y proyectos de automatización o desarrollo",
+};
+```
 
-Para hablar sobre oportunidades de trabajo o proyectos de desarrollo y automatización, escríbeme por [LinkedIn](https://www.linkedin.com/in/cristiancamilotorres/).
+## 🇬🇧 English
 
-## English
+I’m an **Electronics Engineer** focused on **QA Automation, full-stack development, and LLM workflows**. Since 2022, I’ve built and validated production software for transportation operations, corporate training, and operational reporting.
 
-I’m an electronics engineer. I build web applications and APIs, automate end-to-end and API tests with Playwright and pytest, and build workflows with large language models (LLMs). Since 2022, I’ve worked on software for transportation operations, training, and reporting.
+---
 
-**Core tools** · Python, TypeScript, React, Node.js, FastAPI, Playwright, pytest, and n8n.
+## 🚀 Featured Work
 
-### Selected projects
+| Project | Focus | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **MirrOS** | Open Source · Desktop | Screen mirroring & recording for iPhone on Linux/Windows. Worked on recording, bilingual localization, CI tests, and cross-platform releases. | [Repo](https://github.com/Cristiant2608/MirrOS) · [Releases](https://github.com/Cristiant2608/MirrOS/releases) · [CI](https://github.com/Cristiant2608/MirrOS/blob/main/.github/workflows/tests.yml) |
+| **Nuevo Renetur** | Full-Stack · QA · Ops | Built the corporate website (`nuevorenetur.com.co`), contributed to TNR Web/Driver operational workflows, Excel progress exports, and E2E/API test suites. | [Live Site](https://nuevorenetur.com.co/) · [Case Study](https://cristian-torres-portfolio.vercel.app/#projects) |
+| **LLM Task Review** | LLM · Automation | Daily task review pipeline with **n8n, Gemini & Todoist**, versioned prompts, strict JSON schema validation, and optional Telegram delivery. | [Interactive Demo](https://cristian-torres-portfolio.vercel.app/#llm-demo) |
+| **Amaré Flores** | Web · E-commerce UX | Mobile-first floral catalogue with custom delivery selection and structured WhatsApp order generation. | [Live Site](https://amare-flores.vercel.app/) |
 
-- **MirrOS.** I maintain an open-source app for mirroring and recording an iPhone screen on Linux and Windows. I’ve worked on screen recording, bilingual localization, and release packaging. [Source code](https://github.com/Cristiant2608/MirrOS) · [Downloads](https://github.com/Cristiant2608/MirrOS/releases) · [CI tests](https://github.com/Cristiant2608/MirrOS/blob/main/.github/workflows/tests.yml)
-- **Nuevo Renetur · Training and operations.** I implemented Excel exports for course progress and helped validate rankings and assignments. For TNR Web and Driver, I contributed to authorization workflows, digital vouchers, and operations dashboards.
-- **Automation with n8n, Gemini, and Todoist.** I built a daily task review workflow with versioned prompts, a JSON schema for Gemini’s response, and optional delivery of the summary via Telegram. [Try the demo](https://cristian-torres-portfolio.vercel.app/#llm-demo)
-- **Amaré Flores.** A florist website with a bouquet catalog and a workflow for preparing orders via WhatsApp. [Visit the website](https://amare-flores.vercel.app/)
+---
 
-For roles or projects in software development and automation, reach me on [LinkedIn](https://www.linkedin.com/in/cristiancamilotorres/).
+## 🛠 Tech Stack
+
+<div align="center">
+
+**QA Automation & Testing**  
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/API%20Testing-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+**Full-Stack & Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+
+**LLM Workflows, Data & Infrastructure**  
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</div>
+
+---
+
+<div align="center">
+  <sub>💬 Interested in working together? Reach out on <a href="https://www.linkedin.com/in/cristiancamilotorres/">LinkedIn</a> or explore the <a href="https://cristian-torres-portfolio.vercel.app/">interactive portfolio</a>.</sub>
+</div>
