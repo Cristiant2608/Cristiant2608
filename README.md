@@ -9,7 +9,7 @@
   <br />
 
   <a href="https://cristian-torres-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-cristian--torres--portfolio.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-cristian--torres--portfolio.vercel.app-D94B2B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/cristiancamilotorres/">
     <img src="https://img.shields.io/badge/LinkedIn-cristiancamilotorres-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
