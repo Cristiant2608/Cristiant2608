@@ -17,8 +17,8 @@
   <a href="mailto:cristiant2608@gmail.com">
     <img src="https://img.shields.io/badge/Email-cristiant2608%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://cristian-torres-portfolio.vercel.app/cv-cristian-torres-en.pdf">
-    <img src="https://img.shields.io/badge/Resume-CV%20(EN%20%2F%20ES)-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
+  <a href="https://cristian-torres-portfolio.vercel.app/cv-cristian-torres-fde-en.pdf">
+    <img src="https://img.shields.io/badge/Resume-FDE%20CV%20(EN)-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume FDE" />
   </a>
 
   <p>
@@ -30,21 +30,21 @@
 
 ## 🇪🇸 Español
 
-Soy **Ingeniero Electrónico** enfocado en **QA Automation, desarrollo full-stack y automatización con LLM**. Desde 2022 construyo y valido software para operaciones de transporte, capacitación corporativa y reportería operativa.
+Soy **Ingeniero Electrónico** enfocado en **Forward Deployed Engineering, QA Automation, desarrollo full-stack y sistemas con LLM**. Desde 2022 trabajo directamente con operaciones de clientes para diseñar, integrar y validar software en producción.
 
 ```ts
 const cristian = {
   location: "Bogotá, Colombia (UTC-5)",
-  focus: ["QA Automation (E2E & API)", "Full-Stack Web", "LLM Workflows"],
-  openSource: "MirrOS — iPhone screen mirroring & recording for Linux/Windows",
+  focus: ["Forward Deployed Engineering", "QA Automation (E2E & API)", "LLM Workflows & Evals"],
+  openSource: ["MirrOS", "ops-triage-evals (FastAPI + pytest LLM Evals)"],
   productionWeb: ["nuevorenetur.com.co", "amare-flores.vercel.app"],
-  openTo: "Roles remotos/híbridos y proyectos de automatización o desarrollo",
+  openTo: "Forward Deployed Engineer, Solutions Engineering, QA Automation & Full-Stack",
 };
 ```
 
 ## 🇬🇧 English
 
-I’m an **Electronics Engineer** focused on **QA Automation, full-stack development, and LLM workflows**. Since 2022, I’ve built and validated production software for transportation operations, corporate training, and operational reporting.
+I’m an **Electronics Engineer** focused on **Forward Deployed Engineering, QA Automation, full-stack development, and LLM systems**. Since 2022, I’ve partnered directly with client operations to design, ship, and validate production software.
 
 ---
 
@@ -52,6 +52,7 @@ I’m an **Electronics Engineer** focused on **QA Automation, full-stack develop
 
 | Project | Focus | Highlights | Links |
 | :--- | :--- | :--- | :--- |
+| **ops-triage-evals** | FDE · FastAPI · LLM Evals | Structured LLM operational triage API with deterministic anti-hallucination guardrails, bilingual golden dataset, `pytest` eval suite, and GitHub Actions CI. | [Repo](https://github.com/Cristiant2608/ops-triage-evals) · [CI Evals](https://github.com/Cristiant2608/ops-triage-evals/actions) |
 | **MirrOS** | Open Source · Desktop | Screen mirroring & recording for iPhone on Linux/Windows. Worked on recording, bilingual localization, CI tests, and cross-platform releases. | [Repo](https://github.com/Cristiant2608/MirrOS) · [Releases](https://github.com/Cristiant2608/MirrOS/releases) · [CI](https://github.com/Cristiant2608/MirrOS/blob/main/.github/workflows/tests.yml) |
 | **Nuevo Renetur** | Full-Stack · QA · Ops | Built the corporate website (`nuevorenetur.com.co`), contributed to TNR Web/Driver operational workflows, Excel progress exports, and E2E/API test suites. | [Live Site](https://nuevorenetur.com.co/) · [Case Study](https://cristian-torres-portfolio.vercel.app/#projects) |
 | **LLM Task Review** | LLM · Automation | Daily task review pipeline with **n8n, Gemini & Todoist**, versioned prompts, strict JSON schema validation, and optional Telegram delivery. | [Interactive Demo](https://cristian-torres-portfolio.vercel.app/#llm-demo) |
