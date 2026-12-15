@@ -30,6 +30,18 @@ I’m an electronics engineer in Bogotá, Colombia. Since 2022 I’ve built and 
 - **[ops-triage-evals](https://cristian-torres-portfolio.vercel.app/#ops-triage-evals).** Built a FastAPI workflow that checks model-generated voucher IDs against known IDs, with a bilingual pytest suite. [Passing CI run](https://github.com/Cristiant2608/ops-triage-evals/actions/runs/49388522926)
 - **[Caudal](https://cristian-torres-portfolio.vercel.app/#caudal).** Worked on bank reconciliation, reporting, and iOS release validation for a personal finance app based on Abacus. [Abacus base fork](https://github.com/Cristiant2608/abacus)
 
+## AI automation & evaluations
+
+<p>
+  <img src="./assets/toolkit/n8n.webp" width="52" height="27" alt="n8n" />
+  <img src="./assets/toolkit/gemini.webp" width="69" height="27" alt="Gemini" />
+  <img src="./assets/toolkit/todoist.webp" width="72" height="27" alt="Todoist" />
+  <img src="./assets/toolkit/json-schema.webp" width="112" height="27" alt="JSON Schema" />
+</p>
+
+- **Daily task review.** I connected Todoist and Gemini with n8n to prepare a daily summary. The demo lets you try the JSON schema and task ID checks. [Try the validator](https://cristian-torres-portfolio.vercel.app/#llm-demo)
+- **Operational triage.** I built a FastAPI service that checks model-generated voucher IDs against known IDs. The bilingual pytest suite includes a test for an invented voucher. [Read the test](https://github.com/Cristiant2608/ops-triage-evals/blob/abfa88298bdc855f889a8f33eb54362c20b60808/evals/test_evals.py#L53-L71) · [View the passing CI run](https://github.com/Cristiant2608/ops-triage-evals/actions/runs/49388522926)
+
 ## Toolkit
 
 **Web & mobile**
@@ -50,13 +62,6 @@ I’m an electronics engineer in Bogotá, Colombia. Since 2022 I’ve built and 
   <img src="./assets/toolkit/postgresql.webp" width="97" height="27" alt="PostgreSQL" />
   <img src="./assets/toolkit/mongodb.webp" width="86" height="27" alt="MongoDB" />
   <img src="./assets/toolkit/power-bi.webp" width="80" height="27" alt="Power BI" />
-</p>
-
-**AI & automation**
-
-<p>
-  <img src="./assets/toolkit/n8n.webp" width="52" height="27" alt="n8n" />
-  <img src="./assets/toolkit/gemini.webp" width="69" height="27" alt="Gemini" />
 </p>
 
 **Testing & delivery**
@@ -84,9 +89,14 @@ Soy ingeniero electrónico en Bogotá, Colombia. Desde 2022 desarrollo y pruebo 
 - **[ops-triage-evals](https://cristian-torres-portfolio.vercel.app/#ops-triage-evals).** Construí un flujo en FastAPI que coteja los identificadores de voucher devueltos por el modelo con una lista conocida, con pruebas bilingües en pytest. [Ejecución exitosa de CI](https://github.com/Cristiant2608/ops-triage-evals/actions/runs/49388522926)
 - **[Caudal](https://cristian-torres-portfolio.vercel.app/#caudal).** Trabajé en conciliación bancaria, reportes y validación de entregas en iOS para una app de finanzas personales basada en Abacus. [Fork base de Abacus](https://github.com/Cristiant2608/abacus)
 
+### Automatización y evaluación con IA
+
+- **Revisión diaria de tareas.** Integré Todoist y Gemini con n8n para preparar un resumen diario. En la demo puedes probar cómo se valida el esquema JSON y los identificadores de las tareas. [Probar el validador](https://cristian-torres-portfolio.vercel.app/#llm-demo)
+- **Clasificación operativa.** Construí un servicio en FastAPI que coteja los identificadores de voucher del modelo con una lista conocida. La suite bilingüe de pytest incluye una prueba para un voucher inventado. [Leer la prueba](https://github.com/Cristiant2608/ops-triage-evals/blob/abfa88298bdc855f889a8f33eb54362c20b60808/evals/test_evals.py#L53-L71) · [Ver la ejecución de CI](https://github.com/Cristiant2608/ops-triage-evals/actions/runs/49388522926)
+
 ### Herramientas
 
 - **Web y móvil.** React · TypeScript · React Native · Expo
 - **Backend y datos.** Python · FastAPI · Node.js · PostgreSQL · MongoDB · Power BI
-- **IA y automatización.** n8n · Gemini
+- **IA y automatización.** n8n · Gemini · Todoist · JSON Schema
 - **Pruebas y entrega.** Playwright · pytest · GitHub Actions · Docker · Linux
