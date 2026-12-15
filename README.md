@@ -8,7 +8,7 @@ I’m an electronics engineer in Bogotá, Colombia. Since 2022 I’ve built and 
 
 <p>
   <a href="https://cristian-torres-portfolio.vercel.app/#projects"><img src="./assets/action-portfolio.webp" width="144" height="43" alt="View portfolio projects" /></a>
-  <a href="https://cristian-torres-portfolio.vercel.app/#resume"><img src="./assets/action-resume.webp" width="144" height="43" alt="View résumé" /></a>
+  <a href="https://cristian-torres-portfolio.vercel.app/#resume"><img src="./assets/action-resume.webp" width="144" height="43" alt="View resume" /></a>
   <a href="mailto:cristiant2608@gmail.com"><img src="./assets/action-contact.webp" width="144" height="43" alt="Email Cristian Torres" /></a>
   <a href="https://www.linkedin.com/in/cristiancamilotorres/"><img src="./assets/action-linkedin.webp" width="144" height="43" alt="Connect on LinkedIn" /></a>
 </p>
@@ -30,6 +30,45 @@ I’m an electronics engineer in Bogotá, Colombia. Since 2022 I’ve built and 
 - **[ops-triage-evals](https://cristian-torres-portfolio.vercel.app/#ops-triage-evals).** Built a FastAPI workflow that checks model-generated voucher IDs against known IDs, with a bilingual pytest suite. [Passing CI run](https://github.com/Cristiant2608/ops-triage-evals/actions/runs/49388522926)
 - **[Caudal](https://cristian-torres-portfolio.vercel.app/#caudal).** Worked on bank reconciliation, reporting, and iOS release validation for a personal finance app based on Abacus. [Abacus base fork](https://github.com/Cristiant2608/abacus)
 
+## Toolkit
+
+**Web & mobile**
+
+<p>
+  <img src="./assets/toolkit/react.webp" width="62" height="27" alt="React" />
+  <img src="./assets/toolkit/typescript.webp" width="91" height="27" alt="TypeScript" />
+  <img src="./assets/toolkit/react-native.webp" width="102" height="27" alt="React Native" />
+  <img src="./assets/toolkit/expo.webp" width="58" height="27" alt="Expo" />
+</p>
+
+**Backend & data**
+
+<p>
+  <img src="./assets/toolkit/python.webp" width="70" height="27" alt="Python" />
+  <img src="./assets/toolkit/fastapi.webp" width="73" height="27" alt="FastAPI" />
+  <img src="./assets/toolkit/node-js.webp" width="74" height="27" alt="Node.js" />
+  <img src="./assets/toolkit/postgresql.webp" width="97" height="27" alt="PostgreSQL" />
+  <img src="./assets/toolkit/mongodb.webp" width="86" height="27" alt="MongoDB" />
+  <img src="./assets/toolkit/power-bi.webp" width="80" height="27" alt="Power BI" />
+</p>
+
+**AI & automation**
+
+<p>
+  <img src="./assets/toolkit/n8n.webp" width="52" height="27" alt="n8n" />
+  <img src="./assets/toolkit/gemini.webp" width="69" height="27" alt="Gemini" />
+</p>
+
+**Testing & delivery**
+
+<p>
+  <img src="./assets/toolkit/playwright.webp" width="90" height="27" alt="Playwright" />
+  <img src="./assets/toolkit/pytest.webp" width="65" height="27" alt="pytest" />
+  <img src="./assets/toolkit/github-actions.webp" width="115" height="27" alt="GitHub Actions" />
+  <img src="./assets/toolkit/docker.webp" width="71" height="27" alt="Docker" />
+  <img src="./assets/toolkit/linux.webp" width="60" height="27" alt="Linux" />
+</p>
+
 ## Español
 
 **Desarrollo web full-stack · Aplicaciones móviles · Automatización con IA**
@@ -44,3 +83,10 @@ Soy ingeniero electrónico en Bogotá, Colombia. Desde 2022 desarrollo y pruebo 
 - **[MirrOS](https://cristian-torres-portfolio.vercel.app/#mirros).** Contribuí a la grabación sincronizada de pantalla y audio, la localización y el empaquetado de la app de duplicación de iPhone. [Descargar v1.4.0](https://github.com/Cristiant2608/MirrOS/releases/tag/v1.4.0) · [Cambios de grabación integrados](https://github.com/Cristiant2608/MirrOS/pull/28)
 - **[ops-triage-evals](https://cristian-torres-portfolio.vercel.app/#ops-triage-evals).** Construí un flujo en FastAPI que coteja los identificadores de voucher devueltos por el modelo con una lista conocida, con pruebas bilingües en pytest. [Ejecución exitosa de CI](https://github.com/Cristiant2608/ops-triage-evals/actions/runs/49388522926)
 - **[Caudal](https://cristian-torres-portfolio.vercel.app/#caudal).** Trabajé en conciliación bancaria, reportes y validación de entregas en iOS para una app de finanzas personales basada en Abacus. [Fork base de Abacus](https://github.com/Cristiant2608/abacus)
+
+### Herramientas
+
+- **Web y móvil.** React · TypeScript · React Native · Expo
+- **Backend y datos.** Python · FastAPI · Node.js · PostgreSQL · MongoDB · Power BI
+- **IA y automatización.** n8n · Gemini
+- **Pruebas y entrega.** Playwright · pytest · GitHub Actions · Docker · Linux
