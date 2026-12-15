@@ -39,7 +39,7 @@ I’m an electronics engineer in Bogotá, Colombia. Since 2022 I’ve built and 
   <img src="./assets/toolkit/json-schema.webp" width="112" height="27" alt="JSON Schema" />
 </p>
 
-- **Daily task review.** I connected Todoist and Gemini with n8n to prepare a daily summary. The demo lets you try the JSON schema and task ID checks. [Try the validator](https://cristian-torres-portfolio.vercel.app/#llm-demo)
+- **Daily task review.** I connected Todoist and Gemini with n8n to prepare a daily summary. The demo lets you try the JSON schema and task ID checks. [Try the validator](https://cristian-torres-portfolio.vercel.app/?lab=llm#llm-demo)
 - **Operational triage.** I built a FastAPI service that checks model-generated voucher IDs against known IDs. The bilingual pytest suite includes a test for an invented voucher. [Read the test](https://github.com/Cristiant2608/ops-triage-evals/blob/abfa88298bdc855f889a8f33eb54362c20b60808/evals/test_evals.py#L53-L71) · [View the passing CI run](https://github.com/Cristiant2608/ops-triage-evals/actions/runs/49388522926)
 
 ## Toolkit
@@ -91,7 +91,7 @@ Soy ingeniero electrónico en Bogotá, Colombia. Desde 2022 desarrollo y pruebo 
 
 ### Automatización y evaluación con IA
 
-- **Revisión diaria de tareas.** Integré Todoist y Gemini con n8n para preparar un resumen diario. En la demo puedes probar cómo se valida el esquema JSON y los identificadores de las tareas. [Probar el validador](https://cristian-torres-portfolio.vercel.app/#llm-demo)
+- **Revisión diaria de tareas.** Integré Todoist y Gemini con n8n para preparar un resumen diario. En la demo puedes probar cómo se valida el esquema JSON y los identificadores de las tareas. [Probar el validador](https://cristian-torres-portfolio.vercel.app/?lab=llm#llm-demo)
 - **Clasificación operativa.** Construí un servicio en FastAPI que coteja los identificadores de voucher del modelo con una lista conocida. La suite bilingüe de pytest incluye una prueba para un voucher inventado. [Leer la prueba](https://github.com/Cristiant2608/ops-triage-evals/blob/abfa88298bdc855f889a8f33eb54362c20b60808/evals/test_evals.py#L53-L71) · [Ver la ejecución de CI](https://github.com/Cristiant2608/ops-triage-evals/actions/runs/49388522926)
 
 ### Herramientas
