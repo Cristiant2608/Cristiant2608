@@ -28,7 +28,7 @@ I’m an electronics engineer in Bogotá, Colombia. Since 2022 I’ve built and 
 - **[Nuevo Rumbo / TNR](https://cristian-torres-portfolio.vercel.app/#nuevo-rumbo).** Built the company website and contributed to web and mobile workflows for transport authorizations and driver vouchers. [Live company website](https://nuevorenetur.com.co/)
 - **[MirrOS](https://cristian-torres-portfolio.vercel.app/#mirros).** Contributed synchronized screen and audio recording, localization, and packaging to the iPhone mirroring app. [Download v1.4.0](https://github.com/Cristiant2608/MirrOS/releases/tag/v1.4.0) · [Merged recording changes](https://github.com/Cristiant2608/MirrOS/pull/28)
 - **[ops-triage-evals](https://cristian-torres-portfolio.vercel.app/#ops-triage-evals).** Built a FastAPI workflow that checks model-generated voucher IDs against known IDs, with a bilingual pytest suite. [Passing CI run](https://github.com/Cristiant2608/ops-triage-evals/actions/runs/49388522926)
-- **[Caudal](https://cristian-torres-portfolio.vercel.app/#caudal).** Worked on bank reconciliation, reporting, and iOS release validation for a personal finance app based on Abacus. [Abacus base fork](https://github.com/Cristiant2608/abacus)
+- **[Caudal](https://cristian-torres-portfolio.vercel.app/#caudal).** Worked on bank reconciliation, reporting, and release validation for an iOS client for Firefly III based on Abacus. [Caudal source code](https://github.com/Cristiant2608/caudal)
 
 ## AI automation & evaluations
 
@@ -41,6 +41,15 @@ I’m an electronics engineer in Bogotá, Colombia. Since 2022 I’ve built and 
 
 - **Daily task review.** I connected Todoist and Gemini with n8n to prepare a daily summary. The demo lets you try the JSON schema and task ID checks. [Try the validator](https://cristian-torres-portfolio.vercel.app/?lab=llm#llm-demo)
 - **Operational triage.** I built a FastAPI service that checks model-generated voucher IDs against known IDs. The bilingual pytest suite includes a test for an invented voucher. [Read the test](https://github.com/Cristiant2608/ops-triage-evals/blob/abfa88298bdc855f889a8f33eb54362c20b60808/evals/test_evals.py#L53-L71) · [View the passing CI run](https://github.com/Cristiant2608/ops-triage-evals/actions/runs/49388522926)
+
+### AI tools for development
+
+<p>
+  <img src="./assets/toolkit/codex.webp" width="67" height="27" alt="Codex" />
+  <img src="./assets/toolkit/claude-code.webp" width="104" height="27" alt="Claude Code" />
+</p>
+
+I use these coding assistants in my development workflow.
 
 ## Toolkit
 
@@ -87,7 +96,7 @@ Soy ingeniero electrónico en Bogotá, Colombia. Desde 2022 desarrollo y pruebo 
 - **[Nuevo Rumbo / TNR](https://cristian-torres-portfolio.vercel.app/#nuevo-rumbo).** Construí el sitio corporativo y contribuí a los flujos web y móviles de autorizaciones y vouchers de conductor. [Sitio corporativo](https://nuevorenetur.com.co/)
 - **[MirrOS](https://cristian-torres-portfolio.vercel.app/#mirros).** Contribuí a la grabación sincronizada de pantalla y audio, la localización y el empaquetado de la app de duplicación de iPhone. [Descargar v1.4.0](https://github.com/Cristiant2608/MirrOS/releases/tag/v1.4.0) · [Cambios de grabación integrados](https://github.com/Cristiant2608/MirrOS/pull/28)
 - **[ops-triage-evals](https://cristian-torres-portfolio.vercel.app/#ops-triage-evals).** Construí un flujo en FastAPI que coteja los identificadores de voucher devueltos por el modelo con una lista conocida, con pruebas bilingües en pytest. [Ejecución exitosa de CI](https://github.com/Cristiant2608/ops-triage-evals/actions/runs/49388522926)
-- **[Caudal](https://cristian-torres-portfolio.vercel.app/#caudal).** Trabajé en conciliación bancaria, reportes y validación de entregas en iOS para una app de finanzas personales basada en Abacus. [Fork base de Abacus](https://github.com/Cristiant2608/abacus)
+- **[Caudal](https://cristian-torres-portfolio.vercel.app/#caudal).** Trabajé en conciliación bancaria, reportes y validación de entregas para un cliente iOS de Firefly III basado en Abacus. [Código de Caudal](https://github.com/Cristiant2608/caudal)
 
 ### Automatización y evaluación con IA
 
@@ -96,6 +105,7 @@ Soy ingeniero electrónico en Bogotá, Colombia. Desde 2022 desarrollo y pruebo 
 
 ### Herramientas
 
+- **Asistentes de desarrollo.** Codex · Claude Code
 - **Web y móvil.** React · TypeScript · React Native · Expo
 - **Backend y datos.** Python · FastAPI · Node.js · PostgreSQL · MongoDB · Power BI
 - **IA y automatización.** n8n · Gemini · Todoist · JSON Schema
