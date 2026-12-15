@@ -15,7 +15,7 @@ I’m an electronics engineer in Bogotá, Colombia. Since 2022 I’ve built and 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.webp" />
-  <img alt="" src="./assets/profile-light.webp" width="1200" height="330" />
+  <img alt="" src="./assets/profile-light.webp" width="1200" />
 </picture>
 
 ## Selected projects
