@@ -4,7 +4,14 @@
 
 I’m an electronics engineer in Bogotá, Colombia. Since 2022 I’ve built and tested software with operations teams. I’m available for engineering roles and freelance projects.
 
-[Español](#español) · [Portfolio](https://cristian-torres-portfolio.vercel.app/#projects) · [Résumé](https://cristian-torres-portfolio.vercel.app/#resume) · [Email me](mailto:cristiant2608@gmail.com) · [LinkedIn](https://www.linkedin.com/in/cristiancamilotorres/)
+[Leer en español ↓](#español)
+
+<p>
+  <a href="https://cristian-torres-portfolio.vercel.app/#projects"><img src="./assets/action-portfolio.webp" width="144" height="43" alt="View portfolio projects" /></a>
+  <a href="https://cristian-torres-portfolio.vercel.app/#resume"><img src="./assets/action-resume.webp" width="144" height="43" alt="View résumé" /></a>
+  <a href="mailto:cristiant2608@gmail.com"><img src="./assets/action-contact.webp" width="144" height="43" alt="Email Cristian Torres" /></a>
+  <a href="https://www.linkedin.com/in/cristiancamilotorres/"><img src="./assets/action-linkedin.webp" width="144" height="43" alt="Connect on LinkedIn" /></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.webp" />
@@ -12,6 +19,11 @@ I’m an electronics engineer in Bogotá, Colombia. Since 2022 I’ve built and 
 </picture>
 
 ## Selected projects
+
+<p>
+  <a href="https://cristian-torres-portfolio.vercel.app/#nuevo-rumbo"><img src="./assets/project-tnr.webp" width="148" height="81" alt="Nuevo Rumbo case study, with a preview of the corporate website" /></a>
+  <a href="https://cristian-torres-portfolio.vercel.app/#mirros"><img src="./assets/project-mirros.webp" width="148" height="81" alt="MirrOS case study, with a preview of the desktop app" /></a>
+</p>
 
 - **[Nuevo Rumbo / TNR](https://cristian-torres-portfolio.vercel.app/#nuevo-rumbo).** Built the company website and contributed to web and mobile workflows for transport authorizations and driver vouchers. [Live company website](https://nuevorenetur.com.co/)
 - **[MirrOS](https://cristian-torres-portfolio.vercel.app/#mirros).** Contributed synchronized screen and audio recording, localization, and packaging to the iPhone mirroring app. [Download v1.4.0](https://github.com/Cristiant2608/MirrOS/releases/tag/v1.4.0) · [Merged recording changes](https://github.com/Cristiant2608/MirrOS/pull/28)
