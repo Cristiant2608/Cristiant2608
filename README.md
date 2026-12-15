@@ -1,5 +1,10 @@
 # Cristian Camilo Torres Ruiz
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.webp" />
+  <img alt="" src="./assets/profile-light.webp" width="1200" height="330" />
+</picture>
+
 **Full-stack web development · Mobile apps · AI automation**
 
 I’m an electronics engineer based in Bogotá, Colombia. Since 2022 I’ve worked with operations teams to build web and mobile tools, integrate workflows, and validate releases with automated tests. I’m open to engineering roles and freelance projects.
